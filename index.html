@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎂</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="music-player">
+        <button id="music-toggle" class="music-btn">🎵 Pause Music</button>
+        <audio id="birthday-music" loop autoplay>
+            <source src="birthday-song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="name-banner">
+        <div class="banner-content">
+            <span class="banner-star">✨</span>
+            <span class="banner-name">Sunny</span>
+            <span class="banner-star">✨</span>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <section class="hero parallax-section" data-speed="0.5">
+            <div class="hero-content">
+                <div class="age-display">23</div>
+                <h1 class="main-title">Happy Birthday!</h1>
+                <div class="floating-hearts">
+                    <span class="heart">💖</span>
+                    <span class="heart">💝</span>
+                    <span class="heart">💕</span>
+                    <span class="heart">💗</span>
+                    <span class="heart">✨</span>
+                </div>
+                <p class="subtitle">Scroll down for a surprise...</p>
+                <div class="scroll-indicator">
+                    <span>↓</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="message-section parallax-section" data-speed="0.3">
+            <div class="card-3d">
+                <div class="card-inner">
+                    <h2 class="reveal-text">A Special Message</h2>
+                    <div class="message-content reveal-text">
+                        <p>안녕 Sunny,</p>
+                        <p>Today is your special day, and I wanted to create something unique just for you.
+                        Every moment with you feels magical, and I hope this little website brings a smile to your face.</p>
+                        <p>You deserve all the happiness in the world. Happy Birthday! 🎉</p>
+                        <p><br>Constant</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section parallax-section" data-speed="0.4">
+            <h2 class="section-title reveal-text">Special Moments</h2>
+            <div class="photo-gallery">
+                <div class="photo-card" style="--rotation: 5deg">
+                    <img src="withher.jpeg" alt="Together" class="media-content">
+                    <p class="photo-caption">Together 💕</p>
+                </div>
+                <div class="photo-card" style="--rotation: -3deg">
+                    <video class="media-content" autoplay loop muted playsinline>
+                        <source src="sunset.mp4" type="video/mp4">
+                    </video>
+                    <p class="photo-caption">Golden Hour 🌅</p>
+                </div>
+                <div class="photo-card" style="--rotation: 7deg">
+                    <video class="media-content" autoplay loop muted playsinline>
+                        <source src="cute.mp4" type="video/mp4">
+                    </video>
+                    <p class="photo-caption">Cute Moments 🥰</p>
+                </div>
+                <div class="photo-card" style="--rotation: -5deg">
+                    <img src="foodlover.jpg" alt="Food Lover" class="media-content">
+                    <p class="photo-caption">Food Lover 🍰</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="wishes-section parallax-section" data-speed="0.6">
+            <div class="wishes-card">
+                <h2 class="reveal-text">Make a Wish! 🎂</h2>
+                <div class="cake-container">
+                    <div class="birthday-cake">
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+                        🎂
+                    </div>
+                </div>
+                <p class="reveal-text">Click the candle to blow it out!</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
